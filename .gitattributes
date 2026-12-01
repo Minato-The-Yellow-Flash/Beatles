@@ -1,0 +1,18 @@
+* text=auto eol=lf
+
+*.kt text diff=kotlin
+*.kts text diff=kotlin
+*.java text diff=java
+*.xml text
+*.md text
+*.gradle* text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.apk binary
+*.jar binary
+*.keystore binary
+*.jks binary
