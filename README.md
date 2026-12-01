@@ -236,6 +236,8 @@ We welcome contributions from developers of all skill levels! Whether you want t
    ```
 7. Open a **Pull Request (PR)** on the main repository describing your changes and test results.
 
+For setup commands and style conventions, see [CONTRIBUTING.md](CONTRIBUTING.md) and release notes in [CHANGELOG.md](CHANGELOG.md).
+
 ---
 
 Crafted with care, by ~ Team Beatles :)
