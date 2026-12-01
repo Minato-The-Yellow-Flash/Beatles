@@ -21,6 +21,11 @@ Run unit tests before submitting changes:
 ./gradlew testDebugUnitTest --no-daemon
 ```
 
+## Issue & PR Templates
+
+- Use the [Bug Report](.github/ISSUE_TEMPLATE/bug_report.md) or [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md) templates when opening issues.
+- Fill out the [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md) before requesting review.
+
 ## Pull Request Checklist
 
 - Keep commits focused and descriptive (`feat:`, `fix:`, `docs:`, `chore:`, `test:`).
